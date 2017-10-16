@@ -4,4 +4,4 @@ The first part of my research, involved an analysis over the Wd(Wikidata) entiti
 
 In order to analyze Wikidata, the [Wikidata Toolkit](https://www.mediawiki.org/wiki/Wikidata_Toolkit) was used, as recommended by the Wikidata guide. It is a Java based library and its main goal is to make it easy for external developers to take advantage of the data provided by Wikidata in their own applications.
 
-For the analysis the _17.07.2017_ JSON (JavaScript Object Notation) dump file ([20170717.json.gz](dropbox.com)) was used to process the whole Wikidata knowledge base. It contained _29,067,330_ Wikidata items and was approximately _13.6 GB_ in compressed size.
+For the analysis the _17.07.2017_ JSON (JavaScript Object Notation) dump file ([20170717.json.gz](http://dbis.informatik.uni-freiburg.de/WELT/20170717.json.gz)) was used to process the whole Wikidata knowledge base. It contained _29,067,330_ Wikidata items and was approximately _13.6 GB_ in compressed size.
