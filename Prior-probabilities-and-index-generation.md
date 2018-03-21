@@ -9,5 +9,21 @@ The Java project is located under the **prior_probabilities_and_index_generation
 3. **PriorProbabilityCalculation.java** - uses the number of Wikidata sitelinks as the second part of the prior probability. (Output: prior-probability-hash-map.ser)
 4. **LuceneIndexCreation.java** - This step relies on the previous two steps, because while generating the index of surface forms, the prior probabilities are used to store them alongside the surface forms.
 
-# Running
+# Execution of Prior Probability Generation
 
+The **EntityInOutRelationCounter.java** and the **PriorProbabilityCalculation.java** can be run on a local machine due to small RAM constraints and they will output their above mentioned result files under **prior_probabilities_and_index_generation\results**.
+
+# Multi Language Support
+
+Before generating the index of surface forms, decide on the language that you prefer and modify the **LuceneIndexCreation.java** file. This file contains the LANGUAGE variable which is the Wikipedia representation of the language. (e.g. en - English, de - German, fr - French)
+
+# Generation of Index of Surface Forms
+
+For the **LuceneIndexCreation.java** the researchers needs to follow these steps:
+1. Log into your server and create a directory. (e.g. **lucene**). Create a sub-folder. (e.g. **results**) Transfer the **prior-probability-hash-map.ser** and the **vertex-degree-hash-map.ser** to this folder.
+2. Navigate to **\prior_probabilities_and_index_generation** 
+3. Run **mvn clean install**. (On a console with _Maven_ preinstalled)
+4. Transfer the locally generated file under **\prior_probabilities_and_index_generation\target\prior_probabilities_and_index_generation-0.0.1-SNAPSHOT.jar** to your server in a new folder let's say **lucene**. (e.g. using the pscp command)
+5. Transfer the start_index_creation.sh script to the server.
+6. Run **sh start_index_creation.sh** to begin the process of index generation. (This script can be modified to the needs of the user. It is a simple bash scripts that executes commands for directory cleaning and creation)
+7. **Done!** The index will be generated **/lucene/results/wikidatawiki-20170717/lucene**.
