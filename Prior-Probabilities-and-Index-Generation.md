@@ -24,10 +24,11 @@ Before generating the index of surface forms, decide on the language that you pr
 # Generation of Index of Surface Forms
 
 For the **LuceneIndexCreation.java** the researchers needs to follow these steps:
-1. Log into your server and create a directory. (e.g. **lucene**). Create a sub-folder. (e.g. **results**) Transfer the **prior-probability-hash-map.ser** and the **vertex-degree-hash-map.ser** to this folder.
-2. Navigate to **\prior_probabilities_and_index_generation** 
-3. Run **mvn clean install**. (On a console with _Maven_ preinstalled)
-4. Transfer the locally generated file under **\prior_probabilities_and_index_generation\target\prior_probabilities_and_index_generation-0.0.1-SNAPSHOT.jar** to your server in a new folder let's say **lucene**. (e.g. using the pscp command)
-5. Transfer the start_index_creation.sh script to the server.
-6. Run **sh start_index_creation.sh** to begin the process of index generation. (This script can be modified to the needs of the user. It is a simple bash scripts that executes commands for directory cleaning and creation)
-7. **Done!** The index will be generated **/lucene/results/wikidatawiki-20170717/lucene**.
+1. (Online) Log into your server and create a directory. (e.g. **lucene**). Create a sub-folder. (e.g. **results**) Transfer the **prior-probability-hash-map.ser** and the **vertex-degree-hash-map.ser** to this folder.
+2. (Locally) Navigate to **\prior_probabilities_and_index_generation** 
+3. (Locally) Run **mvn clean install**. (On a console with _Maven_ preinstalled)
+4. (Online) Transfer the locally generated file under **\prior_probabilities_and_index_generation\target\prior_probabilities_and_index_generation-0.0.1-SNAPSHOT.jar** to your server in a new folder let's say **lucene**. (e.g. using the pscp command)
+5. (Online) Run the jar file.
+5.1. (Online) If you don't know how to run the file you can use our already written bash script that does it for you. Transfer the start_index_creation.sh script to the server. This script can be found in the **prior_probabilities_and_index_generation\index_generation_script\** folder and should be copied to the **lucene** folder.
+5.2. (Online) Run **sh start_index_creation.sh** to begin the process of index generation. (This script can be modified to the needs of the user. It is a simple bash scripts that executes commands for directory cleaning and creation)
+6. (Online) **Done!** The index will be generated **/lucene/results/wikidatawiki-20170717/lucene**.
