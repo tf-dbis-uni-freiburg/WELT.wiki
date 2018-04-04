@@ -9,6 +9,10 @@ The Java project is located under the **prior_probabilities_and_index_generation
 3. **PriorProbabilityCalculation.java** - uses the number of Wikidata sitelinks as the second part of the prior probability. (Output: prior-probability-hash-map.ser)
 4. **LuceneIndexCreation.java** - This step relies on the previous two steps, because while generating the index of surface forms, the prior probabilities are used to store them alongside the surface forms.
 
+# Connect the dump file, same as in the Analysis Wiki
+
+The dump file [20170717.json.gz](http://dbis.informatik.uni-freiburg.de/WELT/20170717.json.gz), which is explained in greater detail under the Analysis wiki, should be extracted in the Java Project under the path prior_probabilities_and_index_generation\dumpfiles\wikidatawiki.
+
 # Execution of Prior Probability Generation
 
 The **EntityInOutRelationCounter.java** and the **PriorProbabilityCalculation.java** can be run on a local machine due to small RAM constraints and they will output their above mentioned result files under **prior_probabilities_and_index_generation\results**.
