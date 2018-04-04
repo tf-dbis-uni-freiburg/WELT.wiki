@@ -29,6 +29,6 @@ For the **LuceneIndexCreation.java** the researchers needs to follow these steps
 3. (Locally) Run **mvn clean install**. (On a console with _Maven_ preinstalled)
 4. (Online) Transfer the locally generated file under **\prior_probabilities_and_index_generation\target\prior_probabilities_and_index_generation-0.0.1-SNAPSHOT.jar** to your server in a new folder let's say **lucene**. (e.g. using the pscp command)
 5. (Online) Run the jar file.
-  * (Online) If you don't know how to run the file you can use our already written bash script that does it for you. Transfer the start_index_creation.sh script to the server. This script can be found in the **prior_probabilities_and_index_generation\index_generation_script\** folder and should be copied to the **lucene** folder.
-  * (Online) Run **sh start_index_creation.sh** to begin the process of index generation. (This script can be modified to the needs of the user. It is a simple bash scripts that executes commands for directory cleaning and creation)
+I. (Online) If you don't know how to run the file you can use our already written bash script that does it for you. Transfer the start_index_creation.sh script to the server. This script can be found in the **prior_probabilities_and_index_generation\index_generation_script\** folder and should be copied to the **lucene** folder.
+II. (Online) Run **sh start_index_creation.sh** to begin the process of index generation. (This script can be modified to the needs of the user. It is a simple bash scripts that executes commands for directory cleaning and creation)
 6. (Online) **Done!** The index will be generated **/lucene/results/wikidatawiki-20170717/lucene**.
